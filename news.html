@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="უახლესი ტექნოლოგიური სიახლეები NEXTECH-ზე">
+    <title>სიახლეები | NEXTECH</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="top">
+        <h1>NEXTECH</h1>
+        <p>ტექნოლოგიების სამყარო</p>
+    </header>
+    <nav aria-label="მთავარი მენიუ">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="მენიუს გახსნა">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+        <a href="index.html">მთავარი</a>
+        <a class="active" href="news.html">სიახლეები</a>
+        <a href="gadgets.html">გაჯეტები</a>
+        <a href="ai.html">ხელოვნური ინტელექტი</a>
+        <a href="contact.html">კონტაქტი</a>
+        </div>
+    </nav>
+    <main class="container">
+        <h1 class="page-title">ტექნოლოგიური სიახლეები</h1>
+        <section class="grid">
+            <article>
+                <h3>ჩიპების ახალი თაობა</h3>
+                <p>მრავალი მწარმოებელი მუშაობს ენერგოეფექტური პროცესორების შექმნაზე, რომლებიც უფრო სწრაფ და გონივრულ მოწყობილობებს უზრუნველყოფს.</p>
+                <a href="gadgets.html">სხვა პროდუქტები</a>
+            </article>
+            <article>
+                <h3>ინტერნეტი ყოველდღიურ ცხოვრებაში</h3>
+                <p>ჭკვიანი სახლები, ავტომობილები და ქალაქები ყველა მონაცემსა და სერვისს ახლავე უფრო ეფექტურად აკავშირებს.</p>
+                <a href="ai.html">იხილე AI</a>
+            </article>
+            <article>
+                <h3>წარმატებები კიბერუსაფრთხოებაში</h3>
+                <p>ახალი დაცვის სისტემები ხელს უწყობს პერსონალური მონაცემებისა და ღრუბლოვანი სერვისების უსაფრთხოდ შენახვას.</p>
+                <a href="contact.html">დაგვიკავშირდი</a>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <h2>NEXTECH</h2>
+        <p>შენი სივრცე ტექნოლოგიური სიახლეებისთვის.</p>
+        <a href="#top">მთავარზე დაბრუნება</a>
+    </footer>
+    <script>
+        const menuButton = document.querySelector('.menu-toggle');
+        const menu = document.querySelector('nav');
+        menuButton.addEventListener('click', () => {
+            const isOpen = menu.classList.toggle('open');
+            menuButton.setAttribute('aria-expanded', String(isOpen));
+        });
+    </script>
+</body>
+</html>

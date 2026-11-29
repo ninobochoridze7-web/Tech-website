@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="თანამედროვე სმარტფონები და ტექნოლოგიური გაჯეტები">
+    <title>გაჯეტები | NEXTECH</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="top">
+        <h1>NEXTECH</h1>
+        <p>ტექნოლოგიების სამყარო</p>
+    </header>
+    <nav aria-label="მთავარი მენიუ">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="მენიუს გახსნა">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+        <a href="index.html">მთავარი</a>
+        <a href="news.html">სიახლეები</a>
+        <a class="active" href="gadgets.html">გაჯეტები</a>
+        <a href="ai.html">ხელოვნური ინტელექტი</a>
+        <a href="contact.html">კონტაქტი</a>
+        </div>
+    </nav>
+    <main class="container">
+        <h1 class="page-title">საუკეთესო გაჯეტები</h1>
+        <section class="grid">
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=700" alt="თანამედროვე სმარტფონი">
+                <h3>სმარტფონები</h3>
+                <p>ძლიერი კამერები, სუფთა ეკრანები და მთელი დღის ბატარეა.</p>
+            </article>
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=700" alt="თანამედროვე ლეპტოპი">
+                <h3>ლეპტოპები</h3>
+                <p>მსუბუქი და სწრაფი მოდელები სწავლისა და მუშაობისთვის.</p>
+            </article>
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700" alt="სმარტ საათი">
+                <h3>ჭკვიანი საათები</h3>
+                <p>სიახლეები, ჯანმრთელობის მონიტორინგი და სპორტული ფუნქციები.</p>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <h2>NEXTECH</h2>
+        <p>შენი სივრცე ტექნოლოგიური სიახლეებისთვის.</p>
+        <a href="#top">მთავარზე დაბრუნება</a>
+    </footer>
+    <script>
+        const menuButton = document.querySelector('.menu-toggle');
+        const menu = document.querySelector('nav');
+        menuButton.addEventListener('click', () => {
+            const isOpen = menu.classList.toggle('open');
+            menuButton.setAttribute('aria-expanded', String(isOpen));
+        });
+    </script>
+</body>
+</html>

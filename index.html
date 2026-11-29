@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <meta property="og:title" content="NEXTECH — ტექნოლოგიური სიახლეები">
+<meta property="og:description" content="უახლესი ტექნოლოგიური სიახლეები და გაჯეტები ერთ სივრცეში.">
+<meta property="og:type" content="website">
+    <title>NEXTECH | ტექნოლოგიების სამყარო</title>
+    <meta name="description" content="უახლესი ტექნოლოგიური სიახლეები, გაჯეტები და ინოვაციები ერთ სივრცეში.">
+    <meta name="robot" content="index, follow">
+
+</head>
+<body>
+    <header id="top">
+        <h1>NEXTECH</h1>
+        <p>ტექნოლოგიების სამყარო</p>
+    </header>
+    <nav aria-label="მთავარი მენიუ">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="მენიუს გახსნა">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+        <a class="active" href="index.html">მთავარი</a>
+        <a href="news.html">სიახლეები</a>
+        <a href="gadgets.html">გაჯეტები</a>
+        <a href="ai.html">ხელოვნური ინტელექტი</a>
+        <a href="contact.html">კონტაქტი</a>
+        </div>
+    </nav>
+    <main class="container">
+        <section class="hero">
+            <div class="hero-content">
+                <h2>ტექნოლოგია მომავლისთვის</h2>
+                <p>უახლესი ამბები ინოვაციებზე, მომავლის გეჯეტებზე და ხელოვნური ინტელექტის ახალ შესაძლებლობებზე.</p>
+                <a class="button" href="news.html">გაეცანი სიახლეებს</a>
+            </div>
+            <figure>
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="თანამედროვე ელექტრონული ტექნოლოგიები">
+                <figcaption>ინოვაცია, რომელიც ყველას გარს აკრავს.</figcaption>
+            </figure>
+        </section>
+        <section class="technology-layout">
+            <div>
+                <h2>ტექნოლოგიები ჩვენს ცხოვრებაში</h2>
+                <p>მობილური აპლიკაციები, ჭკვიანი მოწყობილობები და ციფრული სერვისები ყოველდღიურობას უფრო სწრაფად და კომფორტულად ხდის.</p>
+                <div class="grid">
+                    <article>
+                        <h3>ახალი გაჯეტები</h3>
+                        <p>სმარტფონები, საათები, აუდიომოწყობილობები და ტექნიკის ტენდენციები.</p>
+                        <a href="gadgets.html">ნახე არჩევანი</a>
+                    </article>
+                    <article>
+                        <h3>ხელოვნური ინტელექტი</h3>
+                        <p>როგორ ცვლის AI განათლებას, მედიცინას და მომხმარებლის გამოცდილებას.</p>
+                        <a href="ai.html">გაიგე მეტი</a>
+                    </article>
+                    <article>
+                        <h3>ტექნოსიახლეები</h3>
+                        <p>მნიშვნელოვანი აღმოჩენები და პროგრესი თანამედროვე ინდუსტრიებში.</p>
+                        <a href="news.html">წაიკითხე</a>
+                    </article>
+                </div>
+            </div>
+            <aside>
+                <h2>იცოდი, რომ?</h2>
+                <p>ხელოვნური ინტელექტი გამოიყენება განათლებაში, მედიცინაში, ტრანსპორტსა და ყოველდღიურ ტექნოლოგიებში.</p>
+            </aside>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <h2>NEXTECH</h2>
+            <p>შენი სივრცე ტექნოლოგიური სიახლეებისთვის.</p>
+            <a href="#top">მთავარზე დაბრუნება</a>
+        </div>
+    </footer>
+    <script>
+        const menuButton = document.querySelector('.menu-toggle');
+        const menu = document.querySelector('nav');
+
+        menuButton.addEventListener('click', () => {
+            const isOpen = menu.classList.toggle('open');
+            menuButton.setAttribute('aria-expanded', String(isOpen));
+        });
+    </script>
+</body>
+</html>
